@@ -5,3 +5,9 @@ playwright-report
 test-results
 .appium.pid
 app-src
+artifacts/
+build/
+build-device/
+DerivedData/
+*.ipa
+node_modules/
