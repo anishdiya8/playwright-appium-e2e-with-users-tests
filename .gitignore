@@ -11,3 +11,9 @@ build-device/
 DerivedData/
 *.ipa
 node_modules/
+artifacts/
+build/
+build-device/
+DerivedData/
+*.ipa
+node_modules/
